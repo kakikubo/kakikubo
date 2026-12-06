@@ -16,6 +16,7 @@ jobs:
       contents: write
     steps:
       # main はブランチ保護で直接 push できないため、生成物は output ブランチに置く
+      # output は profile/*.svg だけを持つ orphan ブランチ。消えたら `git switch --orphan output` で作り直す
       - uses: actions/checkout@v6
         with:
           ref: output
