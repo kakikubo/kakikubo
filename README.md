@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 <p align="left"> 
 
   
-  <img alt="Top Langs" height="150px" src="./profile/top-langs.svg" />
+  <img alt="Top Langs" height="150px" src="https://raw.githubusercontent.com/kakikubo/kakikubo/output/profile/top-langs.svg" />
 
-  <img alt="github stats" height="150px" src="./profile/stats.svg" />
+  <img alt="github stats" height="150px" src="https://raw.githubusercontent.com/kakikubo/kakikubo/output/profile/stats.svg" />
 </p>
 
 

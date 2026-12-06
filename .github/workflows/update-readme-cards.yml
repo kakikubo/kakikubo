@@ -15,7 +15,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      # main はブランチ保護で直接 push できないため、生成物は output ブランチに置く
       - uses: actions/checkout@v6
+        with:
+          ref: output
 
       # Secret が空だと Action は GITHUB_TOKEN に切り替わり、非公開分が黙って抜けるため止める
       - name: Check token
