@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">kakikubo&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 11, Total Commits  (last year) : 3369, Total PRs: 1866, Total Issues: 455, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 11, Total Commits  (last year) : 3370, Total PRs: 1866, Total Issues: 468, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 80.30796605959014;
+        stroke-dashoffset: 80.30793483235637;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >455</text>
+      >468</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
